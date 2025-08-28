@@ -30,7 +30,7 @@ class Pessoa():
     @property
     def sexo(self):
             return self._sexo
-    @altura.setter
+    @sexo.setter
     def sexo(self, valor):
          self._sexo = valor
 
@@ -52,4 +52,5 @@ pessoa1.falar()
 pessoa1.contar()
 pessoa1.medir()
 pessoa1.genero()
+
 
